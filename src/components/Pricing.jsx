@@ -24,7 +24,6 @@ const packages = [
       "Payment and renewal tracking",
       "Attendance tracking",
       "Basic financial reports",
-      "Impulse app listing",
       "Standard technical support",
     ],
   },
