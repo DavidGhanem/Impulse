@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Impulse</title>
+    <!--
+      GitHub Pages serves this file for any path it doesn't have a real
+      file for — which, for a client-side-routed React app, is every
+      route except "/" (e.g. someone clicking a direct link to /confirmed
+      from an email, or /terms from a search result). Without this, those
+      links 404 instead of loading the app and letting React Router take
+      over. Standard trick: encode the real path into a query string,
+      redirect to "/", and index.html's matching inline script decodes it
+      back via history.replaceState before React Router reads the URL.
+      See https://github.com/rafgraph/spa-github-pages for the original.
+    -->
+    <script type="text/javascript">
+      var segmentCount = 0;
+      var l = window.location;
+      l.replace(
+        l.protocol + '//' + l.hostname + (l.port ? ':' + l.port : '') +
+        l.pathname.split('/').slice(0, 1 + segmentCount).join('/') + '/?/' +
+        l.pathname.slice(1).split('/').slice(segmentCount).join('/').replace(/&/g, '~and~') +
+        (l.search ? '&' + l.search.slice(1).replace(/&/g, '~and~') : '') +
+        l.hash
+      );
+    </script>
+  </head>
+  <body></body>
+</html>
