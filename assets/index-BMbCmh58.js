@@ -872,4 +872,62 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
           font-size: 0.85rem !important;
           color: var(--muted) !important;
         }
-      `})]})}function kr(){return(0,M.jsx)(En,{children:(0,M.jsxs)(Rt,{children:[(0,M.jsx)(It,{path:`/`,element:(0,M.jsx)(wr,{})}),(0,M.jsx)(It,{path:`/terms`,element:(0,M.jsx)(Er,{})}),(0,M.jsx)(It,{path:`/privacy`,element:(0,M.jsx)(Dr,{})}),(0,M.jsx)(It,{path:`/confirmed`,element:(0,M.jsx)(Or,{})})]})})}(0,v.createRoot)(document.getElementById(`root`)).render((0,M.jsx)(_.StrictMode,{children:(0,M.jsx)(kr,{})}));
+      `})]})}function kr(){let[e,t]=(0,_.useState)(!1);return(0,_.useEffect)(()=>{let e=setTimeout(()=>{let e=window.location.hash||window.location.search||``;window.location.href=`impulse://reset-password${e}`,t(!0)},300);return()=>clearTimeout(e)},[]),(0,M.jsxs)(M.Fragment,{children:[(0,M.jsx)(`div`,{className:`reset-wrap`,children:(0,M.jsxs)(`div`,{className:`reset-card reveal visible`,children:[(0,M.jsx)(`div`,{className:`reset-icon`,children:(0,M.jsx)(`svg`,{viewBox:`0 0 24 24`,fill:`none`,children:(0,M.jsx)(`path`,{d:`M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zM8 11V7a4 4 0 118 0v4`,stroke:`var(--orange)`,strokeWidth:`2`,strokeLinecap:`round`,strokeLinejoin:`round`})})}),(0,M.jsxs)(`div`,{className:`reset-logo`,children:[(0,M.jsx)(`span`,{style:{color:`var(--white)`},children:`Im`}),(0,M.jsx)(`span`,{style:{color:`var(--orange)`},children:`pulse`})]}),(0,M.jsx)(`h1`,{children:`Taking you to Impulse`}),(0,M.jsx)(`p`,{children:`Opening the app to finish resetting your password.`}),e&&(0,M.jsx)(`p`,{className:`reset-hint`,children:`If the app didn't open automatically, open it yourself and the reset should pick up right where this left off. This link only works once and expires shortly, so if it's stopped working, request a new one from the app.`})]})}),(0,M.jsx)(`style`,{children:`
+        .reset-wrap {
+          min-height: 100vh;
+          width: 100%;
+          background: var(--black);
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          padding: 24px;
+          box-sizing: border-box;
+        }
+        .reset-card {
+          max-width: 420px;
+          width: 100%;
+          background: var(--near-black);
+          border: 1px solid var(--border);
+          border-radius: 20px;
+          padding: 2.5rem 2rem;
+          text-align: center;
+        }
+        .reset-icon {
+          width: 64px;
+          height: 64px;
+          margin: 0 auto 1.5rem;
+          border-radius: 50%;
+          background: rgba(255, 107, 53, 0.1);
+          border: 1px solid rgba(255, 107, 53, 0.3);
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        }
+        .reset-icon svg { width: 28px; height: 28px; }
+        .reset-logo {
+          font-family: "Syne", sans-serif;
+          font-weight: 800;
+          font-size: 1.1rem;
+          letter-spacing: -0.03em;
+          margin-bottom: 1.5rem;
+        }
+        .reset-card h1 {
+          font-family: "Syne", sans-serif;
+          font-size: 1.5rem;
+          font-weight: 800;
+          color: var(--white);
+          margin: 0 0 0.75rem;
+        }
+        .reset-card p {
+          font-family: "DM Sans", sans-serif;
+          font-size: 0.95rem;
+          color: rgba(255,255,255,0.65);
+          line-height: 1.6;
+          margin: 0;
+        }
+        .reset-hint {
+          margin-top: 1rem !important;
+          font-size: 0.85rem !important;
+          color: var(--muted) !important;
+        }
+      `})]})}function Ar(){return(0,M.jsx)(En,{children:(0,M.jsxs)(Rt,{children:[(0,M.jsx)(It,{path:`/`,element:(0,M.jsx)(wr,{})}),(0,M.jsx)(It,{path:`/terms`,element:(0,M.jsx)(Er,{})}),(0,M.jsx)(It,{path:`/privacy`,element:(0,M.jsx)(Dr,{})}),(0,M.jsx)(It,{path:`/confirmed`,element:(0,M.jsx)(Or,{})}),(0,M.jsx)(It,{path:`/reset-password`,element:(0,M.jsx)(kr,{})})]})})}(0,v.createRoot)(document.getElementById(`root`)).render((0,M.jsx)(_.StrictMode,{children:(0,M.jsx)(Ar,{})}));
